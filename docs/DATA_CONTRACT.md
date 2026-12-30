@@ -39,3 +39,8 @@ Top-level object `{"extractor_version", "updated_at", "utoc_status", "baseline",
 ## `data/web/content-diffs.json`
 
 Top-level object `{"extractor_version", "updated_at", "baseline", "history": [...]}` containing initial per-endpoint entity counts and per-version UUID-level `added`, `removed`, `modified` records (with optional `displayName_ko` and `locale_only_change`) across 16 endpoints: `agents`, `weapons`, `maps`, `bundles`, `gamemodes`, `buddies`, `playercards`, `playertitles`, `sprays`, `contracts`, `seasons`, `events`, `themes`, `flex`, `gear`, `ceremonies`.
+
+Since `extractor_version` 3, `added`, `removed`, and `modified` records and the entries in `added_skins`/`removed_skins` may carry an optional `media` object. The same records appear in `content_changes` of `data/latest_changes.json`. `media` holds HTTPS URLs reported by `valorant-api.com` (hosts `media.valorant-api.com` and `*.riotcdn.net`); this repository stores no media files, and the URLs may stop resolving.
+
+- Entities: any of `displayIcon`, `displayIcon2`, `fullPortrait`, `bustPortrait`, `splash`, `largeArt`, `wideArt`, `smallArt`, `fullTransparentIcon`, `fullIcon`, `animationGif`, `verticalPromoImage`, `listViewIcon`, `storeFeaturedImage` (string).
+- Weapon skins: any of `displayIcon`, `wallpaper`, `fullRender` (string), `chromaRenders`, `streamedVideos` (array of strings).
