@@ -1,0 +1,17 @@
+{
+  "baseline": {
+    "captured_at": "2026-12-30T16:48:18Z",
+    "counts": {
+      "agents": 31,
+      "bundles": 332,
+      "gamemodes": 19,
+      "maps": 27,
+      "weapons": 21
+    },
+    "manifest_id": "1559405B13B67E2B",
+    "version": "13.11.00.6022148"
+  },
+  "extractor_version": 1,
+  "history": [],
+  "updated_at": "2026-12-30T16:48:18Z"
+}

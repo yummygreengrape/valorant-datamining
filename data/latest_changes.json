@@ -1,0 +1,63 @@
+{
+  "asset_path_changes": {
+    "added": [],
+    "added_count": 0,
+    "removed": [],
+    "removed_count": 0,
+    "truncated": false
+  },
+  "content_changes": {
+    "endpoints": {},
+    "total_changes": 0
+  },
+  "extractor_version": 1,
+  "manifest_diff_summary": {
+    "added": 417,
+    "modified": 0,
+    "removed": 0,
+    "size_delta_bytes": 40675262492
+  },
+  "manifest_id": "1559405B13B67E2B",
+  "previous_manifest_id": null,
+  "shard_changes": [
+    {
+      "detected_at": "2026-12-30T16:48:18Z",
+      "from_manifest_id": null,
+      "shard": "ap",
+      "to_manifest_id": "1559405B13B67E2B"
+    },
+    {
+      "detected_at": "2026-12-30T16:48:18Z",
+      "from_manifest_id": null,
+      "shard": "br",
+      "to_manifest_id": "1559405B13B67E2B"
+    },
+    {
+      "detected_at": "2026-12-30T16:48:18Z",
+      "from_manifest_id": null,
+      "shard": "eu",
+      "to_manifest_id": "1559405B13B67E2B"
+    },
+    {
+      "detected_at": "2026-12-30T16:48:18Z",
+      "from_manifest_id": null,
+      "shard": "kr",
+      "to_manifest_id": "1559405B13B67E2B"
+    },
+    {
+      "detected_at": "2026-12-30T16:48:18Z",
+      "from_manifest_id": null,
+      "shard": "latam",
+      "to_manifest_id": "1559405B13B67E2B"
+    },
+    {
+      "detected_at": "2026-12-30T16:48:18Z",
+      "from_manifest_id": null,
+      "shard": "na",
+      "to_manifest_id": "1559405B13B67E2B"
+    }
+  ],
+  "timestamp": "2026-12-30T16:48:18Z",
+  "utoc_status": "ok",
+  "version": "13.11.00.6022148"
+}

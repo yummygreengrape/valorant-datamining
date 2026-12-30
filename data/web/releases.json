@@ -1,0 +1,24 @@
+{
+  "extractor_version": 1,
+  "releases": [
+    {
+      "branch": "release-13.11",
+      "engine_version": "5.3.2.0",
+      "first_seen_at": "2026-12-30T16:48:18Z",
+      "manifest_id": "1559405B13B67E2B",
+      "manifest_sha256": "14278d4c000ea6529577a03864346440b2be11358028ee3e4ece8c7578e6296e",
+      "shards_first_seen": {
+        "ap": "2026-12-30T16:48:18Z",
+        "br": "2026-12-30T16:48:18Z",
+        "eu": "2026-12-30T16:48:18Z",
+        "kr": "2026-12-30T16:48:18Z",
+        "latam": "2026-12-30T16:48:18Z",
+        "na": "2026-12-30T16:48:18Z"
+      },
+      "total_bytes": 40675262492,
+      "total_files": 417,
+      "version": "13.11.00.6022148"
+    }
+  ],
+  "updated_at": "2026-12-30T16:48:18Z"
+}

@@ -1,0 +1,41 @@
+# Public Data Contract
+
+All JSON files under `data/` follow an **additive, optional-only** evolution policy:
+existing keys keep their meaning and type, and new fields are added as optional.
+
+## `data/latest_changes.json`
+
+Summary of the most recent published change cycle for bot and webhook consumers.
+
+| Field | Type | Description |
+| --- | --- | --- |
+| `extractor_version` | `integer` | Schema/extractor revision number |
+| `timestamp` | `string` (ISO-8601 UTC) | Publication timestamp |
+| `manifest_id` | `string \| null` | Latest primary manifest ID (16-char uppercase hex) |
+| `previous_manifest_id` | `string \| null` | Previous primary manifest ID |
+| `version` | `string \| null` | Version string from `valorant-api.com/v1/version` |
+| `shard_changes` | `array<object>` | Shards whose `manifest_id` changed in this cycle |
+| `manifest_diff_summary` | `object` | Counts and byte delta (`added`, `removed`, `modified`, `size_delta_bytes`) |
+| `asset_path_changes` | `object` | Added/removed normalized `.utoc` paths (`added_count`, `removed_count`, `added`, `removed`, `truncated`) |
+| `content_changes` | `object` | Per-endpoint added/removed/modified entity summaries |
+| `utoc_status` | `string` | `"ok"`, `"baseline"`, `"skipped"`, `"aes_key_required"`, or `"partial_error"` |
+
+## `data/web/meta.json`
+
+Current state snapshot object (`extractor_version`, `updated_at`, `primary_manifest_id`, `shards`, `api_version`, `utoc_status`, `release_count`, `asset_path_baseline`, `content_baseline`).
+
+## `data/web/releases.json`
+
+Top-level object `{"extractor_version", "updated_at", "releases": [...]}` where each element in `releases` records an observed release (`manifest_id`, `first_seen_at`, `shards_first_seen`, `manifest_sha256`, `total_files`, `total_bytes`, `version`, `branch`, `engine_version`).
+
+## `data/web/manifest-diffs.json`
+
+Top-level object `{"extractor_version", "updated_at", "diffs": [...]}` where each element in `diffs` records a manifest-to-manifest file diff (`from_manifest_id`, `to_manifest_id`, `detected_at`, `summary`, `added`, `removed`, `modified`).
+
+## `data/web/asset-paths.json`
+
+Top-level object `{"extractor_version", "updated_at", "utoc_status", "baseline", "history": [...]}` containing initial baseline counts (`total_paths`, `utoc_files`, `categories`) and per-transition `added`/`removed` normalized paths (text paths only; no binary payloads).
+
+## `data/web/content-diffs.json`
+
+Top-level object `{"extractor_version", "updated_at", "baseline", "history": [...]}` containing initial per-endpoint entity counts and per-version UUID-level `added`, `removed`, `modified` records across `agents`, `weapons`, `maps`, `bundles`, `gamemodes`.

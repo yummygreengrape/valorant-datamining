@@ -1,0 +1,135 @@
+{
+  "api_version": {
+    "branch": "release-13.11",
+    "build_date": "2026-11-24T00:44:09Z",
+    "build_version": "8",
+    "engine_version": "5.3.2.0",
+    "manifest_id": "1559405B13B67E2B",
+    "riot_client_version": "release-13.11-shipping-8-6022148",
+    "version": "13.11.00.6022148"
+  },
+  "asset_path_baseline": {
+    "captured_at": "2026-12-30T16:48:18Z",
+    "categories": {
+      "Abilities": 34,
+      "Audio": 242,
+      "Automation": 3,
+      "BTE": 8,
+      "BehaviorRating": 13,
+      "Bloomline": 1740,
+      "Blueprint": 22,
+      "Blueprints": 128,
+      "Buffs": 37,
+      "Ceremonies": 18,
+      "Characters": 31201,
+      "ChinaOnly": 5,
+      "Cinematics": 1,
+      "ContentEditions": 3,
+      "ContentTiers": 11,
+      "ContextAwareModule": 126,
+      "Contracts": 222,
+      "Currencies": 72,
+      "DamageTypesShared": 6,
+      "Developers": 34,
+      "EditorShapes": 6,
+      "EditorUtilities": 1,
+      "Effects": 33,
+      "Engine": 573,
+      "Enums": 3,
+      "Environment": 34338,
+      "Equippables": 189773,
+      "Events": 37,
+      "GameData": 1,
+      "GameInstance": 2,
+      "GameModes": 2549,
+      "GameObjects": 34,
+      "GameStats": 21,
+      "GameplayMessageSystem": 6,
+      "Gear": 63,
+      "Generated_ZPrepassMeshes": 31,
+      "GlobalMaterials": 58,
+      "Globals": 20,
+      "InputActions": 165,
+      "Interactable": 26,
+      "InternalSelect": 1,
+      "L10N": 81,
+      "Labels": 614,
+      "Lighting": 64,
+      "LiveStory": 2,
+      "Localization": 8,
+      "Maps": 2644,
+      "MassRewards": 10,
+      "Materials": 30,
+      "Meta": 1,
+      "Missions": 3214,
+      "Movies": 11,
+      "News": 5,
+      "Personalization": 16833,
+      "PowderedToast": 2,
+      "Projectiles": 3,
+      "RecruitmentData": 9,
+      "Root": 34,
+      "Seasons": 327,
+      "Settings": 714,
+      "ShooterGame": 3,
+      "Streamed": 2722,
+      "Subscriptions": 9,
+      "SuperGrid": 100,
+      "TEMPASSETS": 3,
+      "Telemetry": 1,
+      "Themes": 931,
+      "UI": 16820,
+      "VFX": 5031,
+      "Voting": 29,
+      "Weapons": 32,
+      "World": 2,
+      "WwiseAudio": 22936
+    },
+    "manifest_id": "1559405B13B67E2B",
+    "total_paths": 334892,
+    "utoc_files": 52
+  },
+  "content_baseline": {
+    "captured_at": "2026-12-30T16:48:18Z",
+    "counts": {
+      "agents": 31,
+      "bundles": 332,
+      "gamemodes": 19,
+      "maps": 27,
+      "weapons": 21
+    },
+    "manifest_id": "1559405B13B67E2B",
+    "version": "13.11.00.6022148"
+  },
+  "extractor_version": 1,
+  "primary_manifest_id": "1559405B13B67E2B",
+  "release_count": 1,
+  "shards": {
+    "ap": {
+      "first_seen_at": "2026-12-30T16:48:18Z",
+      "manifest_id": "1559405B13B67E2B"
+    },
+    "br": {
+      "first_seen_at": "2026-12-30T16:48:18Z",
+      "manifest_id": "1559405B13B67E2B"
+    },
+    "eu": {
+      "first_seen_at": "2026-12-30T16:48:18Z",
+      "manifest_id": "1559405B13B67E2B"
+    },
+    "kr": {
+      "first_seen_at": "2026-12-30T16:48:18Z",
+      "manifest_id": "1559405B13B67E2B"
+    },
+    "latam": {
+      "first_seen_at": "2026-12-30T16:48:18Z",
+      "manifest_id": "1559405B13B67E2B"
+    },
+    "na": {
+      "first_seen_at": "2026-12-30T16:48:18Z",
+      "manifest_id": "1559405B13B67E2B"
+    }
+  },
+  "updated_at": "2026-12-30T16:48:18Z",
+  "utoc_status": "ok"
+}
