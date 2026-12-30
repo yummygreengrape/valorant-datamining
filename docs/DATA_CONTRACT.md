@@ -30,7 +30,7 @@ Top-level object `{"extractor_version", "updated_at", "releases": [...]}` where 
 
 ## `data/web/manifest-diffs.json`
 
-Top-level object `{"extractor_version", "updated_at", "diffs": [...]}` where each element in `diffs` records a manifest-to-manifest file diff (`from_manifest_id`, `to_manifest_id`, `detected_at`, `summary`, `added`, `removed`, `modified`).
+Top-level object `{"extractor_version", "updated_at", "diffs": [...]}` where each element in `diffs` records a manifest-to-manifest file diff (`from_manifest_id`, `to_manifest_id`, `detected_at`, `summary`, `added`, `removed`, `modified`). File entries carry a `category`: `paks_utoc`, `paks_ucas`, `paks_pak`, `binaries`, `movies` (`.mp4`/`.webm`), `locale`, or `other`. `movies` was introduced before any diff was published, so no published entry uses another category for a movie file.
 
 ## `data/web/asset-paths.json`
 
