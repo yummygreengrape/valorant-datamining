@@ -1,6 +1,6 @@
 {
   "baseline": {
-    "captured_at": "2026-12-30T16:48:18Z",
+    "captured_at": "2026-12-30T17:42:32Z",
     "counts": {
       "agents": 31,
       "bundles": 332,
@@ -13,5 +13,5 @@
   },
   "extractor_version": 1,
   "history": [],
-  "updated_at": "2026-12-30T16:48:18Z"
+  "updated_at": "2026-12-30T17:42:32Z"
 }

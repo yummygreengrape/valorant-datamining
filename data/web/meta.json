@@ -9,7 +9,7 @@
     "version": "13.11.00.6022148"
   },
   "asset_path_baseline": {
-    "captured_at": "2026-12-30T16:48:18Z",
+    "captured_at": "2026-12-30T17:42:32Z",
     "categories": {
       "Abilities": 34,
       "Audio": 242,
@@ -90,7 +90,7 @@
     "utoc_files": 52
   },
   "content_baseline": {
-    "captured_at": "2026-12-30T16:48:18Z",
+    "captured_at": "2026-12-30T17:42:32Z",
     "counts": {
       "agents": 31,
       "bundles": 332,
@@ -106,30 +106,30 @@
   "release_count": 1,
   "shards": {
     "ap": {
-      "first_seen_at": "2026-12-30T16:48:18Z",
+      "first_seen_at": "2026-12-30T17:42:32Z",
       "manifest_id": "1559405B13B67E2B"
     },
     "br": {
-      "first_seen_at": "2026-12-30T16:48:18Z",
+      "first_seen_at": "2026-12-30T17:42:32Z",
       "manifest_id": "1559405B13B67E2B"
     },
     "eu": {
-      "first_seen_at": "2026-12-30T16:48:18Z",
+      "first_seen_at": "2026-12-30T17:42:32Z",
       "manifest_id": "1559405B13B67E2B"
     },
     "kr": {
-      "first_seen_at": "2026-12-30T16:48:18Z",
+      "first_seen_at": "2026-12-30T17:42:32Z",
       "manifest_id": "1559405B13B67E2B"
     },
     "latam": {
-      "first_seen_at": "2026-12-30T16:48:18Z",
+      "first_seen_at": "2026-12-30T17:42:32Z",
       "manifest_id": "1559405B13B67E2B"
     },
     "na": {
-      "first_seen_at": "2026-12-30T16:48:18Z",
+      "first_seen_at": "2026-12-30T17:42:32Z",
       "manifest_id": "1559405B13B67E2B"
     }
   },
-  "updated_at": "2026-12-30T16:48:18Z",
+  "updated_at": "2026-12-30T17:42:32Z",
   "utoc_status": "ok"
 }
