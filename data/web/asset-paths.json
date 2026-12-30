@@ -1,6 +1,6 @@
 {
   "baseline": {
-    "captured_at": "2026-12-30T17:42:32Z",
+    "captured_at": "2026-12-30T17:43:46Z",
     "categories": {
       "Abilities": 34,
       "Audio": 242,
@@ -82,6 +82,6 @@
   },
   "extractor_version": 1,
   "history": [],
-  "updated_at": "2026-12-30T17:42:32Z",
+  "updated_at": "2026-12-30T17:43:46Z",
   "utoc_status": "ok"
 }

@@ -21,43 +21,43 @@
   "previous_manifest_id": null,
   "shard_changes": [
     {
-      "detected_at": "2026-12-30T17:42:32Z",
+      "detected_at": "2026-12-30T17:43:46Z",
       "from_manifest_id": null,
       "shard": "ap",
       "to_manifest_id": "1559405B13B67E2B"
     },
     {
-      "detected_at": "2026-12-30T17:42:32Z",
+      "detected_at": "2026-12-30T17:43:46Z",
       "from_manifest_id": null,
       "shard": "br",
       "to_manifest_id": "1559405B13B67E2B"
     },
     {
-      "detected_at": "2026-12-30T17:42:32Z",
+      "detected_at": "2026-12-30T17:43:46Z",
       "from_manifest_id": null,
       "shard": "eu",
       "to_manifest_id": "1559405B13B67E2B"
     },
     {
-      "detected_at": "2026-12-30T17:42:32Z",
+      "detected_at": "2026-12-30T17:43:46Z",
       "from_manifest_id": null,
       "shard": "kr",
       "to_manifest_id": "1559405B13B67E2B"
     },
     {
-      "detected_at": "2026-12-30T17:42:32Z",
+      "detected_at": "2026-12-30T17:43:46Z",
       "from_manifest_id": null,
       "shard": "latam",
       "to_manifest_id": "1559405B13B67E2B"
     },
     {
-      "detected_at": "2026-12-30T17:42:32Z",
+      "detected_at": "2026-12-30T17:43:46Z",
       "from_manifest_id": null,
       "shard": "na",
       "to_manifest_id": "1559405B13B67E2B"
     }
   ],
-  "timestamp": "2026-12-30T17:42:32Z",
+  "timestamp": "2026-12-30T17:43:46Z",
   "utoc_status": "ok",
   "version": "13.11.00.6022148"
 }
