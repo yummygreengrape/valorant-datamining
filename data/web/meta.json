@@ -99,7 +99,7 @@
     "utoc_files": 52
   },
   "content_baseline": {
-    "captured_at": "2026-12-30T18:06:04Z",
+    "captured_at": "2026-12-30T20:58:26Z",
     "counts": {
       "agents": 31,
       "buddies": 929,
@@ -121,7 +121,7 @@
     "manifest_id": "1559405B13B67E2B",
     "version": "13.11.00.6022148"
   },
-  "extractor_version": 2,
+  "extractor_version": 3,
   "primary_manifest_id": "1559405B13B67E2B",
   "release_count": 1,
   "shards": {
@@ -150,6 +150,6 @@
       "manifest_id": "1559405B13B67E2B"
     }
   },
-  "updated_at": "2026-12-30T18:06:04Z",
+  "updated_at": "2026-12-30T20:58:26Z",
   "utoc_status": "ok"
 }

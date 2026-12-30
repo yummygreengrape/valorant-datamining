@@ -10,7 +10,7 @@
     "endpoints": {},
     "total_changes": 0
   },
-  "extractor_version": 2,
+  "extractor_version": 3,
   "manifest_diff_summary": {
     "added": 0,
     "modified": 0,
@@ -20,7 +20,7 @@
   "manifest_id": "1559405B13B67E2B",
   "previous_manifest_id": "1559405B13B67E2B",
   "shard_changes": [],
-  "timestamp": "2026-12-30T18:06:04Z",
+  "timestamp": "2026-12-30T20:58:26Z",
   "utoc_status": "ok",
   "version": "13.11.00.6022148"
 }
