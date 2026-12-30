@@ -10,54 +10,17 @@
     "endpoints": {},
     "total_changes": 0
   },
-  "extractor_version": 1,
+  "extractor_version": 2,
   "manifest_diff_summary": {
-    "added": 417,
+    "added": 0,
     "modified": 0,
     "removed": 0,
-    "size_delta_bytes": 40675262492
+    "size_delta_bytes": 0
   },
   "manifest_id": "1559405B13B67E2B",
-  "previous_manifest_id": null,
-  "shard_changes": [
-    {
-      "detected_at": "2026-12-30T17:43:46Z",
-      "from_manifest_id": null,
-      "shard": "ap",
-      "to_manifest_id": "1559405B13B67E2B"
-    },
-    {
-      "detected_at": "2026-12-30T17:43:46Z",
-      "from_manifest_id": null,
-      "shard": "br",
-      "to_manifest_id": "1559405B13B67E2B"
-    },
-    {
-      "detected_at": "2026-12-30T17:43:46Z",
-      "from_manifest_id": null,
-      "shard": "eu",
-      "to_manifest_id": "1559405B13B67E2B"
-    },
-    {
-      "detected_at": "2026-12-30T17:43:46Z",
-      "from_manifest_id": null,
-      "shard": "kr",
-      "to_manifest_id": "1559405B13B67E2B"
-    },
-    {
-      "detected_at": "2026-12-30T17:43:46Z",
-      "from_manifest_id": null,
-      "shard": "latam",
-      "to_manifest_id": "1559405B13B67E2B"
-    },
-    {
-      "detected_at": "2026-12-30T17:43:46Z",
-      "from_manifest_id": null,
-      "shard": "na",
-      "to_manifest_id": "1559405B13B67E2B"
-    }
-  ],
-  "timestamp": "2026-12-30T17:43:46Z",
+  "previous_manifest_id": "1559405B13B67E2B",
+  "shard_changes": [],
+  "timestamp": "2026-12-30T18:06:04Z",
   "utoc_status": "ok",
   "version": "13.11.00.6022148"
 }

@@ -85,23 +85,43 @@
       "World": 2,
       "WwiseAudio": 22936
     },
+    "codename_counts": {
+      "buddies": 872,
+      "characters": 40,
+      "contracts": 58,
+      "gamemodes": 42,
+      "maps": 31,
+      "seasons": 3,
+      "themes": 467
+    },
     "manifest_id": "1559405B13B67E2B",
     "total_paths": 334892,
     "utoc_files": 52
   },
   "content_baseline": {
-    "captured_at": "2026-12-30T17:43:46Z",
+    "captured_at": "2026-12-30T18:06:04Z",
     "counts": {
       "agents": 31,
+      "buddies": 929,
       "bundles": 332,
+      "ceremonies": 6,
+      "contracts": 88,
+      "events": 18,
+      "flex": 24,
       "gamemodes": 19,
+      "gear": 3,
       "maps": 27,
+      "playercards": 1040,
+      "playertitles": 460,
+      "seasons": 62,
+      "sprays": 943,
+      "themes": 465,
       "weapons": 21
     },
     "manifest_id": "1559405B13B67E2B",
     "version": "13.11.00.6022148"
   },
-  "extractor_version": 1,
+  "extractor_version": 2,
   "primary_manifest_id": "1559405B13B67E2B",
   "release_count": 1,
   "shards": {
@@ -130,6 +150,6 @@
       "manifest_id": "1559405B13B67E2B"
     }
   },
-  "updated_at": "2026-12-30T17:43:46Z",
+  "updated_at": "2026-12-30T18:06:04Z",
   "utoc_status": "ok"
 }

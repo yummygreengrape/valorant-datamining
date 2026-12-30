@@ -1,5 +1,5 @@
 {
-  "extractor_version": 1,
+  "extractor_version": 2,
   "releases": [
     {
       "branch": "release-13.11",
@@ -20,5 +20,5 @@
       "version": "13.11.00.6022148"
     }
   ],
-  "updated_at": "2026-12-30T17:43:46Z"
+  "updated_at": "2026-12-30T18:06:04Z"
 }

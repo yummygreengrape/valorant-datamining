@@ -1,17 +1,28 @@
 {
   "baseline": {
-    "captured_at": "2026-12-30T17:43:46Z",
+    "captured_at": "2026-12-30T18:06:04Z",
     "counts": {
       "agents": 31,
+      "buddies": 929,
       "bundles": 332,
+      "ceremonies": 6,
+      "contracts": 88,
+      "events": 18,
+      "flex": 24,
       "gamemodes": 19,
+      "gear": 3,
       "maps": 27,
+      "playercards": 1040,
+      "playertitles": 460,
+      "seasons": 62,
+      "sprays": 943,
+      "themes": 465,
       "weapons": 21
     },
     "manifest_id": "1559405B13B67E2B",
     "version": "13.11.00.6022148"
   },
-  "extractor_version": 1,
+  "extractor_version": 2,
   "history": [],
-  "updated_at": "2026-12-30T17:43:46Z"
+  "updated_at": "2026-12-30T18:06:04Z"
 }
